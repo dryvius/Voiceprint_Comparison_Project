@@ -52,5 +52,5 @@ coverage/
 .nyc_output/
 
 # --- ONNX 模型（体积大，需自行下载，见 README）---
-Models/*
-!Models/.gitkeep
+# Models/*
+# !Models/.gitkeep
