@@ -1,0 +1,56 @@
+# =============================================================================
+# 全仓库通用规则（Client / Server / 根目录均适用）
+# =============================================================================
+
+# --- 操作系统 ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# --- 编辑器与 IDE ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- 日志 ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- 依赖 ---
+node_modules/
+
+# --- 环境变量与密钥（仅提交 *.example 模板）---
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.*.example
+
+# --- TypeScript 增量编译缓存 ---
+*.tsbuildinfo
+
+# --- 测试覆盖率 ---
+coverage/
+.nyc_output/
+
+# --- ONNX 模型（体积大，需自行下载，见 README）---
+Models/*
+!Models/.gitkeep
